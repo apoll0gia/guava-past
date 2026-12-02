@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#641b20">
+<title>Loja | Guava Past</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="loja.css"></head><body>
+<div class="announcement">FEITO COM CARINHO • BOLO DE FUBÁ COM GOIABADA</div>
+<header class="header" id="topo"><a class="brand" href="index.html"><img src="assets/logo-guava-past.jpg" alt="Logo Guava Past"></a>
+<button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav class="nav"><a href="index.html">Início</a><a href="#catalogo">Produtos</a><a href="index.html#historia">Nossa história</a></nav>
+<a class="header-cta" href="#catalogo">Comprar <span>↗</span></a></header>
+<main><section class="shop-hero"><div><span class="eyebrow"><i></i> LOJA GUAVA PAST</span><h1>Escolha seu<br><em>momento doce.</em></h1>
+<p>Receitas com gostinho de casa, preparadas para deixar seu café e sua sobremesa ainda melhores.</p><a class="button button-dark" href="#catalogo">Ver produtos <span>↓</span></a></div>
+<img src="assets/bolo-calda.jpg" alt="Bolo de fubá com goiabada"></section>
+<section class="section shop-section" id="catalogo"><div class="section-heading"><div><span class="eyebrow">CATÁLOGO</span><h2>Feitos para <em>aproveitar.</em></h2></div><p>Escolha os itens e quantidades. Os valores e a disponibilidade são confirmados pela loja antes do fechamento.</p></div>
+<div class="shop-grid">
+<article class="shop-card"><div class="shop-photo"><img src="assets/bolo-fatia.jpg" alt="Bolo de fubá com goiabada"></div><div class="shop-info"><span class="product-tag">CLÁSSICO DA CASA</span><h3>Bolo de fubá com goiabada</h3><p>Massa fofinha com goiabada, para compartilhar.</p><div class="shop-price">Consulte o valor</div><div class="shop-controls"><label>Quantidade</label><div class="quantity"><button data-minus="bolo">−</button><output id="q-bolo">0</output><button data-plus="bolo">+</button></div></div><button class="button button-dark shop-add" data-add="bolo">Adicionar à sacola</button></div></article>
+<article class="shop-card"><div class="shop-photo"><img src="assets/bolo-no-pote.jpg" alt="Guava no pote"></div><div class="shop-info"><span class="product-tag">PORÇÃO INDIVIDUAL</span><h3>Guava no pote</h3><p>Camadas de bolo e goiabada para comer de colher.</p><div class="shop-price">Consulte o valor</div><div class="shop-controls"><label>Quantidade</label><div class="quantity"><button data-minus="pote">−</button><output id="q-pote">0</output><button data-plus="pote">+</button></div></div><button class="button button-dark shop-add" data-add="pote">Adicionar à sacola</button></div></article></div>
+<p class="product-disclaimer">* Preços, tamanhos, prazo e disponibilidade devem ser confirmados diretamente com a Guava Past.</p></section>
+<section class="order-banner"><div><span class="eyebrow">PEDIDO PERSONALIZADO</span><h2>Seu pedido, do<br>seu jeitinho.</h2><p>Adicione os produtos à sacola e envie sua seleção para a loja.</p></div><button class="button button-cream" id="open-cart">Abrir minha sacola →</button></section></main>
+<footer class="footer"><div class="footer-top"><img src="assets/logo-guava-past.jpg" alt="Guava Past"><p>O sabor clássico que sempre combina.</p><a href="#topo">Voltar ao topo ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> Guava Past.</span><a href="index.html">Voltar ao site principal</a></div></footer>
+<aside class="cart-panel" aria-live="polite"><button class="cart-close" aria-label="Fechar sacola">×</button><span class="eyebrow">SUA SELEÇÃO</span><h2>Sacola <em>Guava Past</em></h2><div id="cart-items"><p class="empty-cart">Sua sacola ainda está vazia.</p></div><label class="checkout-label" for="customer-note">Observações do pedido</label><textarea id="customer-note" rows="3" placeholder="Ex.: data desejada, tamanho ou dúvidas"></textarea><button id="checkout" class="button button-dark full-button" disabled>Preparar pedido →</button><p class="cart-hint">Os valores e a disponibilidade serão confirmados pela loja. Nenhum pagamento é cobrado nesta página.</p></aside>
+<div class="cart-overlay"></div><button class="cart-fab" aria-label="Abrir sacola">Sacola <span id="cart-count">0</span></button><div class="toast" role="status"></div><script src="loja.js"></script></body></html>
